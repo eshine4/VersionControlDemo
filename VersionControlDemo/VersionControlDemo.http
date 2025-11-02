@@ -1,0 +1,6 @@
+@VersionControlDemo_HostAddress = http://localhost:5038
+
+GET {{VersionControlDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
